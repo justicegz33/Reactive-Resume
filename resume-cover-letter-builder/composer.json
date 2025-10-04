@@ -1,0 +1,23 @@
+{
+    "name": "resume-cover-letter-builder/wordpress-plugin",
+    "description": "WordPress plugin for building resumes and cover letters with live preview",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Your Name",
+            "email": "your.email@example.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.2"
+    },
+    "require-dev": {
+        "dompdf/dompdf": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "RCLB\\": "includes/"
+        }
+    }
+}
