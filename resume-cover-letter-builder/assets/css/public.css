@@ -1,0 +1,333 @@
+/**
+ * Public Styles for Resume & Cover Letter Builder
+ */
+
+.rclb-resume-display,
+.rclb-cover-letter-display {
+    max-width: 800px;
+    margin: 20px auto;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.rclb-download-controls {
+    padding: 15px 20px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #ddd;
+    text-align: right;
+}
+
+.rclb-download-pdf-btn {
+    background: #0073aa;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.rclb-download-pdf-btn:hover {
+    background: #005a87;
+}
+
+.rclb-resume-content,
+.rclb-cover-letter-content {
+    padding: 40px;
+}
+
+/* Resume Styles */
+.rclb-resume-template-modern,
+.rclb-resume-template-professional,
+.rclb-resume-template-creative {
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+    color: #333;
+}
+
+.rclb-resume-template-modern h1,
+.rclb-resume-template-professional h1,
+.rclb-resume-template-creative h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+    color: #2563eb;
+}
+
+.rclb-resume-template-modern h2,
+.rclb-resume-template-professional h2,
+.rclb-resume-template-creative h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 20px 0 10px 0;
+    color: #2563eb;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 5px;
+}
+
+.rclb-resume-template-modern h3,
+.rclb-resume-template-professional h3,
+.rclb-resume-template-creative h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 15px 0 5px 0;
+    color: #333;
+}
+
+.rclb-resume-template-modern p,
+.rclb-resume-template-professional p,
+.rclb-resume-template-creative p {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+}
+
+.rclb-resume-template-modern .contact-info,
+.rclb-resume-template-professional .contact-info,
+.rclb-resume-template-creative .contact-info {
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.rclb-resume-template-modern .contact-info span,
+.rclb-resume-template-professional .contact-info span,
+.rclb-resume-template-creative .contact-info span {
+    margin-right: 15px;
+}
+
+.rclb-resume-template-modern .summary,
+.rclb-resume-template-professional .summary,
+.rclb-resume-template-creative .summary {
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.rclb-resume-template-modern .experience-item,
+.rclb-resume-template-professional .experience-item,
+.rclb-resume-template-creative .experience-item,
+.rclb-resume-template-modern .education-item,
+.rclb-resume-template-professional .education-item,
+.rclb-resume-template-creative .education-item {
+    margin-bottom: 15px;
+}
+
+.rclb-resume-template-modern .experience-item h4,
+.rclb-resume-template-professional .experience-item h4,
+.rclb-resume-template-creative .experience-item h4,
+.rclb-resume-template-modern .education-item h4,
+.rclb-resume-template-professional .education-item h4,
+.rclb-resume-template-creative .education-item h4 {
+    margin: 0 0 5px 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.rclb-resume-template-modern .experience-item .company,
+.rclb-resume-template-professional .experience-item .company,
+.rclb-resume-template-creative .experience-item .company,
+.rclb-resume-template-modern .education-item .institution,
+.rclb-resume-template-professional .education-item .institution,
+.rclb-resume-template-creative .education-item .institution {
+    font-weight: 500;
+    color: #2563eb;
+}
+
+.rclb-resume-template-modern .experience-item .date,
+.rclb-resume-template-professional .experience-item .date,
+.rclb-resume-template-creative .experience-item .date,
+.rclb-resume-template-modern .education-item .date,
+.rclb-resume-template-professional .education-item .date,
+.rclb-resume-template-creative .education-item .date {
+    color: #666;
+    font-size: 13px;
+}
+
+.rclb-resume-template-modern .skills,
+.rclb-resume-template-professional .skills,
+.rclb-resume-template-creative .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.rclb-resume-template-modern .skill,
+.rclb-resume-template-professional .skill,
+.rclb-resume-template-creative .skill {
+    background: #f0f0f0;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+/* Cover Letter Styles */
+.rclb-cover-letter-template-modern,
+.rclb-cover-letter-template-professional,
+.rclb-cover-letter-template-creative {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.rclb-cover-letter-template-modern .header,
+.rclb-cover-letter-template-professional .header,
+.rclb-cover-letter-template-creative .header {
+    margin-bottom: 30px;
+}
+
+.rclb-cover-letter-template-modern .header h1,
+.rclb-cover-letter-template-professional .header h1,
+.rclb-cover-letter-template-creative .header h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0 0 20px 0;
+    color: #2563eb;
+}
+
+.rclb-cover-letter-template-modern .contact-info,
+.rclb-cover-letter-template-professional .contact-info,
+.rclb-cover-letter-template-creative .contact-info {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.rclb-cover-letter-template-modern .company-info,
+.rclb-cover-letter-template-professional .company-info,
+.rclb-cover-letter-template-creative .company-info {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.rclb-cover-letter-template-modern .greeting,
+.rclb-cover-letter-template-professional .greeting,
+.rclb-cover-letter-template-creative .greeting {
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.rclb-cover-letter-template-modern .paragraph,
+.rclb-cover-letter-template-professional .paragraph,
+.rclb-cover-letter-template-creative .paragraph {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.rclb-cover-letter-template-modern .closing,
+.rclb-cover-letter-template-professional .closing,
+.rclb-cover-letter-template-creative .closing {
+    margin-top: 30px;
+}
+
+.rclb-cover-letter-template-modern .signature,
+.rclb-cover-letter-template-professional .signature,
+.rclb-cover-letter-template-creative .signature {
+    margin-top: 40px;
+}
+
+/* Template Variations */
+.rclb-resume-template-professional h1,
+.rclb-resume-template-professional h2 {
+    color: #1f2937;
+}
+
+.rclb-resume-template-professional h2 {
+    border-bottom-color: #1f2937;
+}
+
+.rclb-resume-template-creative h1,
+.rclb-resume-template-creative h2 {
+    color: #7c3aed;
+}
+
+.rclb-resume-template-creative h2 {
+    border-bottom-color: #7c3aed;
+}
+
+.rclb-resume-template-creative .skill {
+    background: #f3e8ff;
+    color: #7c3aed;
+}
+
+.rclb-cover-letter-template-professional .header h1 {
+    color: #1f2937;
+}
+
+.rclb-cover-letter-template-creative .header h1 {
+    color: #7c3aed;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .rclb-resume-display,
+    .rclb-cover-letter-display {
+        margin: 10px;
+        border-radius: 4px;
+    }
+    
+    .rclb-resume-content,
+    .rclb-cover-letter-content {
+        padding: 20px;
+    }
+    
+    .rclb-download-controls {
+        padding: 10px 15px;
+        text-align: center;
+    }
+    
+    .rclb-download-pdf-btn {
+        width: 100%;
+    }
+    
+    .rclb-resume-template-modern h1,
+    .rclb-resume-template-professional h1,
+    .rclb-resume-template-creative h1 {
+        font-size: 24px;
+    }
+    
+    .rclb-resume-template-modern h2,
+    .rclb-resume-template-professional h2,
+    .rclb-resume-template-creative h2 {
+        font-size: 16px;
+    }
+    
+    .rclb-resume-template-modern .skills,
+    .rclb-resume-template-professional .skills,
+    .rclb-resume-template-creative .skills {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .rclb-download-controls {
+        display: none;
+    }
+    
+    .rclb-resume-display,
+    .rclb-cover-letter-display {
+        box-shadow: none;
+        border: none;
+        margin: 0;
+        max-width: none;
+    }
+    
+    .rclb-resume-content,
+    .rclb-cover-letter-content {
+        padding: 0;
+    }
+    
+    .rclb-resume-template-modern,
+    .rclb-resume-template-professional,
+    .rclb-resume-template-creative,
+    .rclb-cover-letter-template-modern,
+    .rclb-cover-letter-template-professional,
+    .rclb-cover-letter-template-creative {
+        -webkit-print-color-adjust: exact;
+        color-adjust: exact;
+    }
+}
